@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_revo-uninstaller-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Revo Uninstaller 2026 is build 5.5.6 of VS Revo Group's uninstaller for Windows. The program runs the vendor's own uninstall routine first and then scans the disk and registry for what it left behind, listing files, folders, registry keys and services so you can remove them in the same pass. The vendor page gives the system floor as 32-bit and 64-bit Windows 7 through 11 plus Server editions, 512 MB of RAM and 85 MB of disk space.
@@ -27,7 +27,7 @@ The rest of the window holds a small toolbox: Quick Multiple Uninstall, a Window
 ![Revo Uninstaller Windows Apps view listing installed Store apps with cleanup buttons](screenshots/revo-uninstaller-2026-2.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_revo-uninstaller-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -133,7 +133,7 @@ Use the download button on this page — it opens the Revo Uninstaller 2026 5.5.
 Independent package. Built by independent maintainers from the 5.5.6 release; VS Revo Group did not publish or endorse this build. Revo Uninstaller is a trademark of its owner. Provided as is, without warranty.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_revo-uninstaller-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
