@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Revo Uninstaller 2026 logo" width="96"></p>
 <h1 align="center">Revo Uninstaller 2026</h1>
 <p align="center">Windows uninstaller that clears leftover files and registry keys, with forced uninstall, Hunter Mode and an installation monitor</p>
-<p align="center"><b>Revo Uninstaller 2026 5.5.6 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>Revo Uninstaller 2026 5.5.6 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-5.5.6-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -20,33 +22,34 @@ The rest of the window holds a small toolbox: Quick Multiple Uninstall, a Window
 
 ## Screenshots
 
-![Revo Uninstaller main window with the installed programs list and the uninstall toolbar](screenshots/revo_uninstaller_main.jpg)
+![Revo Uninstaller main window with the installed programs list and the uninstall toolbar](screenshots/revo-uninstaller-2026-1.jpg)
 
-![Revo Uninstaller Windows Apps view listing installed Store apps with cleanup buttons](screenshots/revo_windows_apps.jpg)
+![Revo Uninstaller Windows Apps view listing installed Store apps with cleanup buttons](screenshots/revo-uninstaller-2026-2.jpg)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Uninstall with leftover scan:** Runs the program's own uninstaller, then searches disk and registry for leftovers and shows them in a tree you can tick through before deleting.
-
 - **Forced Uninstall:** Removes software that has no entry in the installed programs list or whose uninstaller is broken. You point at the name or folder and the scanner builds its own trace.
-
 - **Hunter Mode:** A crosshair you drag onto a window, desktop shortcut or tray icon. The tool finds the process behind it and offers uninstall, stop, delete or open its folder.
-
 - **Real-Time Installation Monitor:** Records the files, folders and registry changes an installer makes, so the next removal has an exact map even for apps that scatter files across the system.
-
 - **Logs Database:** Keeps the traces from monitored installs and past removals so they can be replayed, edited or reused to clean an app on another machine.
-
 - **Backup Manager:** Exports registry and file changes to a backup before deletion, so a cleanup can be undone if something important was ticked by mistake.
-
 - **Quick Multiple Uninstall and Windows Apps:** Batch mode removes several programs in a row without stopping at each prompt, and the Windows Apps tab covers packages installed from the Microsoft Store.
-
 - **Cleaning tools:** Junk Files Cleaner, Browser Extensions cleanup and Autorun Manager deal with the usual leftovers: temporary files, toolbar extensions and startup entries.
 
-## How it works
+## What's new in 5.5.6
+
+- **Uninstall with leftover scan**
+- **Forced Uninstall**
+- **Hunter Mode**
+- **Real-Time Installation Monitor**
+
+## How to install
 
 1. Press the download button on this page and save the Windows setup from the landing page.
 2. Run the setup and start the program. The main window lists the software installed on the machine, sorted by name, size or install date.
@@ -132,6 +135,13 @@ Independent package. Built by independent maintainers from the 5.5.6 release; VS
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: revo uninstaller 2026 · revo uninstaller 2026 free download · revo uninstaller 2026 full version · revo uninstaller 2026 offline installer · revo uninstaller 2026 windows 11 · revo uninstaller 2026 windows 10 · revo uninstaller 2026 setup · revo uninstaller 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
