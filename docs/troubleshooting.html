@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Revo Uninstaller 2026 troubleshooting</title>
-<meta name="description" content="Common fixes for Revo Uninstaller 2026.">
+<title>Revo Uninstaller leaves files or breaks an app trace</title>
+<meta name="description" content="Check restore points, leftover review and Hunter Mode limits before deleting remaining entries.">
 <link rel="canonical" href="https://deepinalembic60.github.io/revo-uninstaller-2026-free-download-windows/troubleshooting.html">
 <style>
 :root{color-scheme:light}
@@ -32,8 +32,21 @@ ul.guides li{margin:.45rem 0}
 <div class="paper">
 <nav><a href="index.html"><strong>Revo Guide</strong></a><a href="https://github.com/Deepinalembic60/revo-uninstaller-2026-free-download-windows">View on GitHub</a></nav>
 <main>
-<h1>Revo Uninstaller 2026 troubleshooting</h1>
-<p>Check the <a href="faq.html">FAQ</a> and the official sources.</p>
+<h1>Revo Uninstaller leaves files or breaks an app trace</h1>
+<p class="lead">Common checks for Revo Uninstaller 2026 on Windows. Change one setting at a time and note the original value so you can roll back.</p>
+<h2>1. Files or registry keys stay after an uninstall</h2>
+<p>Run the uninstall again and on the leftover scan tick the remaining folders and registry keys manually. Some items are shared or protected; the Logs Database in Pro shows what the original installer recorded.</p>
+<h2>2. A program fails to start after removing leftovers</h2>
+<p>Restore the System Restore point created before cleaning, then reinstall the affected program. Only delete entries that match the removed program&#x27;s folder and vendor key.</p>
+<h2>3. Hunter Mode does not target a window</h2>
+<p>Run Revo Uninstaller as administrator for elevated windows; without it, resume with the list view. UWP apps and some store-protected processes cannot be targeted by Hunter Mode.</p>
+<h2>4. Real-Time Installation Monitor is not available</h2>
+<p>That feature is part of the Pro edition. The free build still scans leftovers after an uninstall; use the monitor only if you have a licence.</p>
+<h2>5. The uninstall freezes while running the program&#x27;s own uninstaller</h2>
+<p>Wait a minute before stopping it: some installers wait on child processes. If it is genuinely stuck, kill the uninstaller and use Forced Uninstall on the program&#x27;s folder.</p>
+<h2>6. Backup or restore point missing after a crash</h2>
+<p>Open System Properties → System Protection → System Restore to check the last point. Revo&#x27;s own backup (if enabled) lists deleted items for restoring manually; without one, reinstall the program and start over.</p>
+<p>See also <a href="faq.html">FAQ</a> · <a href="install.html">installation</a> · <a href="index.html">all guides</a></p>
 </main>
 <footer>Independent documentation. Product names and trademarks belong to their respective owners. <a href="https://github.com/Deepinalembic60/revo-uninstaller-2026-free-download-windows">Repository</a> · <a href="index.html">Home</a></footer>
 </div>
