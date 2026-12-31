@@ -1,5 +1,5 @@
 <p align="center"><img src="screenshots/logo.png" alt="Revo Uninstaller 2026 logo" width="96"></p>
-<h1 align="center">Revo Uninstaller 2026</h1>
+<h1 align="center">Revo Uninstaller 2026 for Windows 10 and 11 — Installer, Forced Uninstall and leftovers</h1>
 <p align="center">Windows uninstaller that clears leftover files and registry keys, with forced uninstall, Hunter Mode and an installation monitor</p>
 <p align="center"><b>Revo Uninstaller 2026 5.5.6 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
@@ -9,6 +9,8 @@
 </p>
 
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
+<p align="center"><b>Official download page:</b> <a href="https://www.revouninstaller.com/">revouninstaller.com</a></p>
 
 <p align="center">
   <a href="https://software-expert.cv/download_revo-uninstaller-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -50,7 +52,7 @@ The rest of the window holds a small toolbox: Quick Multiple Uninstall, a Window
 
 ## How to install
 
-1. Press the download button on this page and save the Windows setup from the landing page.
+1. Open the official download page and save the Windows setup from the landing page.
 2. Run the setup and start the program. The main window lists the software installed on the machine, sorted by name, size or install date.
 3. Pick an entry and click Uninstall. Revo runs the program's own uninstaller, then scans for leftovers and shows files, folders and registry keys it found.
 4. Review the tree, leave Backup Manager on if you want a rollback, tick what should go and confirm the removal.
@@ -122,7 +124,21 @@ a
 <details>
 <summary>Where can I download Revo Uninstaller 2026 for Windows 11/10?</summary>
 
-Use the download button on this page — it opens the Revo Uninstaller 2026 5.5.6 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: revo uninstaller 2026 free download, revo uninstaller 2026 download for Windows.
+The official revouninstaller.com site lists the 5.5.6 build for Windows and the free and Pro editions. Download the setup from there and check the edition table before installing. Install steps and screenshots are in this guide.
+
+</details>
+
+<details>
+<summary>Should I create a System Restore point before a Forced Uninstall?</summary>
+
+Yes. Forced Uninstall can remove registry keys any program depends on. Create a restore point from Windows (or the option in Revo's settings) before deleting an already-removed program's leftovers.
+
+</details>
+
+<details>
+<summary>What is Hunter Mode used for?</summary>
+
+It is a small crosshair you drag onto a program's window, taskbar icon or tray icon to open uninstall, stop-autostart or kill options for it. It helps with apps whose uninstaller is broken or hides its entry.
 
 </details>
 
